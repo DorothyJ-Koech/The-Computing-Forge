@@ -154,19 +154,30 @@ Markdown uses special symbols to format text.
 Examples:
 
 **Markdown syntax - Purpose**
+
 "# Heading" - Creates a main heading (Heading 1).
+
 "## Subheading" - Creates a second-level heading (Heading 2).
+
 "### Smaller heading" - Creates a third-level heading (Heading 3).
+
 "**Important**" - Makes text bold.
+
 "*Emphasis*" - Makes text italic.
+
 "- Item" - Creates a bullet point.
+
 " `code` "- Formats inline code.
 
 Example:
 
 "# Introduction to Computers"
 
-When GitHub renders this Markdown, it displays " #Introduction to Computers•" as a large heading instead of showing the "#" symbol.
+When GitHub renders this Markdown, it displays.
+
+#Introduction to Computers.
+
+As a large heading instead of showing the "#" symbol.
 
 8.5 **Importance of Markdown in GitHub**
 
