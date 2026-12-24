@@ -54,9 +54,9 @@ This journey follows a concept-to-mastery approach:
 
 **<ins>Current Status**</ins>
 
-Stage: ***Fundamentals***
+Stage: *Fundamentals*
 
-Current lesson: Introduction to Computers and Computer Science
+Current lesson: *Introduction to Computers and Computer Science*
 
 Progress: In progress
 
