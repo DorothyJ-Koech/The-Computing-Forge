@@ -1,4 +1,4 @@
-The Computing Forge
+<ins>**The Computing Forge**</ins>
 
 From Computer Literacy to Computer Science and Professional Technology Engineering
 
@@ -6,11 +6,11 @@ Welcome to The Computing Forge — a self-directed learning and practical engine
 
 This repository documents my progression from an absolute beginner in computing to university-level Computer Science knowledge and professional technical competence.
 
-Learning Objectives
+<ins>**Learning Objectives**</ins>
 
 My goal is to understand not only how to use computers, but also how they work internally, how software is developed, how information is processed and how modern technology infrastructure is designed and maintained.
 
-Learning Roadmap
+<ins>**Learning Roadmap**</ins>
 
 1. **Computer Literacy and Fundamentals** — Understanding computers, hardware, software and operating systems.
 2. **Programming Foundations** — Learning programming concepts, Python and problem-solving.
@@ -22,7 +22,7 @@ Learning Roadmap
 8. **Career Exploration and Specialisation** — Practically exploring different technology careers before choosing a specialisation.
 9. **Projects and Portfolio Development** — Building original projects that demonstrate practical technical knowledge.
 
-Repository Contents
+<ins>**Repository Contents**</ins>
 
 - **`00-github-skills/`** — Git, GitHub, Markdown and version control.
 
@@ -40,7 +40,7 @@ Repository Contents
 
 These folders will be created progressively as the learning journey develops.
 
-Learning Philosophy
+<ins>**Learning Philosophy**</ins>
 
 This journey follows a concept-to-mastery approach:
 
@@ -52,9 +52,9 @@ This journey follows a concept-to-mastery approach:
 - Document progress, challenges and solutions.
 - Build knowledge progressively from beginner to advanced level.
 
-Current Status
+*Current Status*
 
-Stage: Computer Fundamentals
+Stage: *<ins> Fundamentals*</ins>
 
 Current lesson: Introduction to Computers and Computer Science
 
