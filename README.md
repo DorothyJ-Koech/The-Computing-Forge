@@ -52,9 +52,9 @@ This journey follows a concept-to-mastery approach:
 - Document progress, challenges and solutions.
 - Build knowledge progressively from beginner to advanced level.
 
-<ins>#Current Status</ins>
+<ins># Current Status</ins>
 
-Stage: ##Fundamentals
+Stage: ## Fundamentals
 
 Current lesson: **Introduction to Computers and Computer Science**
 
