@@ -1,6 +1,6 @@
 # <ins>GitHub Skills  — Lesson 1: Understanding Git, GitHub and Repositories</ins>
 
-1.**Learning Objectives**
+1. **Learning Objectives**
 
 By the end of this lesson, I should be able to:
 
@@ -12,7 +12,7 @@ By the end of this lesson, I should be able to:
 - Explain commits and version control.
 - Understand the purpose of Markdown.
 
-2.**What Is GitHub?**
+2. **What Is GitHub?**
 
 GitHub is an online platform for hosting, managing, sharing and collaborating on software projects and other digital work.
 
@@ -20,7 +20,7 @@ It allows developers and learners to store programming code, documentation, lear
 
 GitHub can also be used to demonstrate technical skills through a public portfolio.
 
-3.**What Is Git?**
+3. **What Is Git?**
 
 Git is a distributed version control system.
 
@@ -36,11 +36,11 @@ Git helps developers:
 
 Distributed means that developers can maintain complete local copies of a repository, including its history.
 
-4.**Git Versus GitHub**
+4. **Git Versus GitHub**
 
 Although Git and GitHub are related, they are two different technologies.
 
-4.1**Git**
+4.1 **Git**
 
 Git is a distributed version control system used to track changes made to files over time.
 
@@ -74,7 +74,7 @@ Git manages version control, while GitHub provides an online environment for hos
 Git can work independently without GitHub. However, GitHub uses Git to manage the version history of hosted repositories.
 
 
-5.**What Is a Repository?**
+5. **What Is a Repository?**
 
 A repository, commonly called a ***repo***, is a project space containing files, folders and version history.
 
@@ -86,21 +86,21 @@ Example:
 
 This repository will organise my Computer Science studies and practical GitHub learning.
 
-6.**Important GitHub Terminology**
+6. **Important GitHub Terminology**
 
-- ***Repository***: A project space containing files and version history.
-- ***File***: A document, program or other stored item.
-- ***Folder***: A container used to organise files.
-- ***README***: An introductory document describing a project.
-- ***Commit***: A recorded snapshot of repository changes.
-- ***Branch***: A separate line of development.
-- ***Main***: The primary branch of a repository.
-- ***Markdown***: A lightweight language for formatting documents.
-- ***Push***: Sending local commits to a remote repository.
-- ***Pull***: Bringing remote changes into a local repository.
-- ***Clone***: Creating a local copy of a repository.
+- ***Repository:*** A project space containing files and version history.
+- ***File:*** A document, program or other stored item.
+- ***Folder:*** A container used to organise files.
+- ***README:*** An introductory document describing a project.
+- ***Commit:*** A recorded snapshot of repository changes.
+- ***Branch:*** A separate line of development.
+- ***Main:*** The primary branch of a repository.
+- ***Markdown:*** A lightweight language for formatting documents.
+- ***Push:*** Sending local commits to a remote repository.
+- ***Pull:*** Bringing remote changes into a local repository.
+- ***Clone:*** Creating a local copy of a repository.
 
-7.**Understanding Commits**
+7. **Understanding Commits**
 
 A commit records a snapshot of changes in a Git repository.
 
@@ -114,7 +114,7 @@ Examples:
 
 Commits help maintain an understandable project history.
 
-8.**Markdown and Its Purpose**
+8. **Markdown and Its Purpose**
 
 8.1 **What Is Markdown?**
 
@@ -126,26 +126,26 @@ Markdown is commonly used on GitHub to write README files, project documentation
 
 8.2 **Characteristics of Markdown**
 
-- ***Simple syntax***: Uses easy-to-understand symbols and characters for formatting text.
-- ***Lightweight***: Does not require complicated formatting commands.
-- ***Human-readable***: The original Markdown text is easy for people to read.
-- ***Platform compatibility***: Can be used on different operating systems and applications that support Markdown.
-- ***Easy to edit***: Markdown documents can be created and edited using ordinary text editors.
-- ***Structured formatting***: Supports headings, paragraphs, lists, tables and other document elements.
-- ***Code support***: Allows programmers to display code clearly within documentation.
-- ***File extension***: Markdown documents commonly use the ".md" or ".markdown" file extension.
+- ***Simple syntax:*** Uses easy-to-understand symbols and characters for formatting text.
+- ***Lightweight:*** Does not require complicated formatting commands.
+- ***Human-readable:*** The original Markdown text is easy for people to read.
+- ***Platform compatibility:*** Can be used on different operating systems and applications that support Markdown.
+- ***Easy to edit:*** Markdown documents can be created and edited using ordinary text editors.
+- ***Structured formatting:*** Supports headings, paragraphs, lists, tables and other document elements.
+- ***Code support:*** Allows programmers to display code clearly within documentation.
+- ***File extension:*** Markdown documents commonly use the ".md" or ".markdown" file extension.
 
 8.3 **Purpose of Markdown**
 
 Markdown is used for several purposes:
 
-- ***Document formatting***: Organises plain text into structured documents.
-- ***Technical documentation***: Helps developers explain how software and systems work.
-- ***Project descriptions***: Used to create README files that introduce and describe projects.
-- ***Learning notes***: Allows students to organise lessons and study materials.
-- ***Code documentation***: Makes programming examples easier to read and understand.
-- ***Collaboration***: Helps teams create and maintain consistent project documentation.
-- ***Knowledge sharing***: Makes information easier to publish and share online.
+- ***Document formatting:*** Organises plain text into structured documents.
+- ***Technical documentation:*** Helps developers explain how software and systems work.
+- ***Project descriptions:*** Used to create README files that introduce and describe projects.
+- ***Learning notes:*** Allows students to organise lessons and study materials.
+- ***Code documentation:*** Makes programming examples easier to read and understand.
+- ***Collaboration:*** Helps teams create and maintain consistent project documentation.
+- ***Knowledge sharing:*** Makes information easier to publish and share online.
 
 8.4 **Basic Markdown Syntax**
 
@@ -155,19 +155,19 @@ Examples:
 
 **Markdown syntax - Purpose**
 
-"# Heading" - Creates a main heading (Heading 1).
+(# Heading) - Creates a main heading (Heading 1).
 
-"## Subheading" - Creates a second-level heading (Heading 2).
+(## Subheading) - Creates a second-level heading (Heading 2).
 
-"### Smaller heading" - Creates a third-level heading (Heading 3).
+(### Smaller heading) - Creates a third-level heading (Heading 3).
 
-"**Important**" - Makes text bold.
+(**Important**) - Makes text bold by wrapping a word with two asterisks (**word**).
 
-"*Emphasis*" - Makes text italic.
+(*Emphasis*) - Makes text italic by wrap a word with one asterisk (*word*) 
 
 "- Item" - Creates a bullet point.
 
-" `code` "- Formats inline code.
+(`code`) - Formats inline code by wraping a word with a backtick
 
 Example:
 
@@ -185,13 +185,13 @@ Markdown is important in GitHub because it makes project documentation easier to
 
 It allows developers and learners to create professional-looking documentation without needing advanced word-processing software.
 
-9.**Practical Understanding**
+9. **Practical Understanding**
 
 My repository, ***The-Computing-Forge***, will contain separate folders for GitHub skills, Computer Science subjects, programming, mathematics and practical projects.
 
 The GitHub skills folder will document my progress in learning version control, repository management, Markdown and collaboration.
 
-10.**Lesson Reflection**
+10. **Lesson Reflection**
 
 I have learned that Git is a version control system, while GitHub is an online platform that hosts Git repositories and supports collaboration.
 
