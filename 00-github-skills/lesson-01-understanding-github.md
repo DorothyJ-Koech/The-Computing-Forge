@@ -1,4 +1,4 @@
-# <ins>GitHub Skills  — Lesson 1: Understanding Git, GitHub and Repositories</ins>
+you# <ins>GitHub Skills  — Lesson 1: Understanding Git, GitHub and Repositories</ins>
 
 1. **Learning Objectives**
 
@@ -161,13 +161,13 @@ Examples:
 
 (### Smaller heading) - Creates a third-level heading (Heading 3).
 
-(**Important**) - Makes text bold by wrapping a word with two asterisks (**word**).
+To make text bold - wrap a word with two asterisks.
 
-(*Emphasis*) - Makes text italic by wrap a word with one asterisk (*word*) 
+To make text italic - wrap a word with one asterisk. 
 
 "- Item" - Creates a bullet point.
 
-(`code`) - Formats inline code by wraping a word with a backtick
+To format inline code - wrap a word with a backtick
 
 Example:
 
@@ -177,7 +177,7 @@ When GitHub renders this Markdown, it displays.
 
 #Introduction to Computers.
 
-As a large heading instead of showing the "#" symbol.
+As a large heading without showing the "#" symbol before it.
 
 8.5 **Importance of Markdown in GitHub**
 
