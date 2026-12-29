@@ -51,13 +51,11 @@ This journey follows a concept-to-mastery approach:
 - Document progress, challenges and solutions.
 - Build knowledge progressively from beginner to advanced level.
 
-<ins>***Current Status***</ins>
+<u>**_How to Navigate This Repository_**</u>
 
-Stage: ***Fundamentals***
-
-Current lesson: ***Introduction to Computers and Computer Science***
-
-Progress: In progress
+Welcome!
+* **Where to start:** Begin with the **`00-github-skills`** topic section in the repository contents above.
+* **How to read the notes:** Click directly on any **topic link** to be taken straight to its notes folder.
 
 ---
 
