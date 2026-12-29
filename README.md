@@ -24,8 +24,7 @@ My goal is to understand not only how to use computers, but also how they work i
 
 <ins>**Repository Contents**</ins>
 
-- **`00-github-skills/`** — Git, GitHub, Markdown and version control.
-
+- **[`00-github-skills/`](./00-github-skills)** — Git, GitHub, Markdown and version control.
 - **`01-computer-fundamentals/`** — Computer Science foundations.
 - **`02-programming/`** — Programming lessons and exercises.
 - **`03-computer-science-mathematics/`** — Mathematics and computational logic.
