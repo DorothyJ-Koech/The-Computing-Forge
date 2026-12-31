@@ -1,10 +1,10 @@
-*<ins>GitHub Skills — Lesson 2: Understanding the GitHub Repository Interface<ins/>*
+**<ins>GitHub Skills — Lesson 2: Understanding the GitHub Repository Interface<ins/>**
 
 ["⬅️ Go back to Lesson 1: Understanding Git, GitHub and Repositories"](lesson-01-understanding-github.md)
 
 ---
 
-1. *Learning Objectives*
+**1. Learning Objectives**
 
 By the end of this lesson, you should be able to:
 
@@ -14,7 +14,7 @@ By the end of this lesson, you should be able to:
 4. Understand how files and folders are organized.
 5. Navigate your own GitHub repository confidently.
 
-2. *What Is the GitHub Repository Interface?*
+**2. What Is the GitHub Repository Interface?**
 
 The GitHub repository interface is the collection of pages, menus, buttons, tabs and tools that allow users to view and manage their repositories.
 
@@ -24,11 +24,11 @@ For example, when you open The-Computing-Forge, you can access your learning doc
 
 These are all parts of the GitHub repository interface.
 
-3. *Main Sections of a GitHub Repository*
+**3. Main Sections of a GitHub Repository**
 
 GitHub provides different sections to help users manage projects, collaborate and develop software.
 
-3.1 **Code**
+3.1 ***Code***
 
 The Code section contains the main files and folders of a repository.
 
@@ -51,7 +51,7 @@ Your learning materials are organized into folders such as:
 
 Each folder organizes materials belonging to a particular subject.
 
-3.2 **Issues**
+3.2 ***Issues***
 
 Issues are used to report problems, suggest improvements and discuss tasks related to a project.
 
@@ -66,7 +66,7 @@ Real-life example:
 
 If you discover incorrect information in one of your Computer Science lessons, you could create an Issue describing what needs to be corrected.
 
-3.3 **Pull Requests**
+3.3 ***Pull Requests***
 
 A Pull Request (PR) is a proposal to introduce changes into a repository.
 
@@ -84,7 +84,7 @@ Example:
 
 Imagine another student improves one of your lessons. They can submit a Pull Request so you can review their proposed changes before accepting them.
 
-3.4 **Actions**
+3.4 ***Actions***
 
 GitHub Actions is a platform for automating tasks in a repository.
 
@@ -102,7 +102,7 @@ Real-life example:
 
 When a programmer updates an application, GitHub Actions can automatically run tests to check whether the changes have introduced errors.
 
-3.5 **Projects**
+3.5 ***Projects***
 
 GitHub Projects helps users organize and track work.
 
@@ -123,7 +123,7 @@ A project board can organize tasks into stages such as:
 
 This helps users understand what needs attention and what has already been completed.
 
-3.6 **Wiki**
+3.6 ***Wiki***
 
 A Wiki is a space for creating and organizing additional documentation about a project.
 
@@ -137,7 +137,7 @@ It can contain:
 
 For example, a software project can use its Wiki to explain how users should install and operate the software.
 
-3.7 **Security**
+3.7 ***Security***
 
 The Security section provides tools and information that help protect repositories and software.
 
@@ -150,7 +150,7 @@ Depending on the repository and available features, it may help users:
 
 Security is important because software can contain weaknesses that attackers may exploit.
 
-3.8 **Insights**
+3.8 ***Insights***
 
 Insights provides information about repository activity and development.
 
@@ -164,7 +164,7 @@ Depending on the available features, it can show:
 
 This information helps project owners understand how their repositories are developing.
 
-3.9 **Settings**
+3.9 ***Settings***
 
 The Settings section allows repository owners and authorized users to manage repository configuration.
 
@@ -179,11 +179,11 @@ Depending on permissions, settings may include:
 
 Important: Be careful when changing settings because some changes can affect how other people access or use your repository.
 
-4. *Other Important Repository Elements*
+**4. Other Important Repository Elements**
 
 Apart from the main sections, there are other important elements you should understand.
 
-4.1 **Repository Name**
+4.1 ***Repository Name***
 
 The repository name uniquely identifies your project on GitHub.
 
@@ -193,7 +193,7 @@ Example:
 
 A good repository name should be meaningful, descriptive and easy to recognize.
 
-4.2 **Branch Selector**
+4.2 ***Branch Selector***
 
 A branch is a separate line of development within a repository.
 
@@ -203,7 +203,7 @@ For example, a programmer can create a branch to test a new feature before addin
 
 The default branch is commonly named "main".
 
-4.3 **File and Folder List**
+4.3 ***File and Folder List***
 
 This area displays the files and folders stored in your repository.
 
@@ -217,7 +217,7 @@ Example:
 
 This folder contains your GitHub learning lessons.
 
-4.4 **Commit History**
+4.4 ***Commit History***
 
 A commit is a recorded snapshot of changes made to a repository.
 
@@ -229,7 +229,7 @@ For example, when you publish Lesson 2, you can use this commit message:
 
 The message describes the changes you have made.
 
-4.5 **Watch, Star and Fork**
+4.5 ***Watch, Star and Fork***
 
 These are three different GitHub features.
 
@@ -247,7 +247,7 @@ Forking creates your own copy of another person's repository under your GitHub a
 
 You can use a fork to experiment with changes without directly modifying the original repository.
 
-5. *How GitHub Sections Work Together*
+**5. How GitHub Sections Work Together**
 
 The different sections of GitHub work together to support software development and project management.
 
@@ -264,7 +264,7 @@ Consider this example:
 
 This shows how GitHub supports different stages of software development.
 
-6. *Practical Exercise: Explore Your Repository*
+**6. Practical Exercise: Explore Your Repository**
 
 Now it is time to practise using my own repository.
 
@@ -279,17 +279,17 @@ Open **The-Computing-Forge** on GitHub and complete these activities:
 7. Explore the available repository sections.
 8. Open Settings and observe the available options without changing anything.
 
-*Exercise Questions
+***Exercise Questions
 
-Answer the following questions:*
+Answer the following questions:***
 
-Question 1: **What is the name of your repository?**
+**Question 1:** ***What is the name of your repository?***
 
 Answer:
 
 The name of my repository is The-Computing-Forge. It is the unique name of my GitHub project. It identifies my work and contains my organized Computer Science learning materials, practical exercises, experiments and projects.
 
-Question 2: **Where are your lesson documents stored?**
+**Question 2:** **Where are your lesson documents stored?**
 
 Answer:
 
@@ -303,7 +303,7 @@ For example:
 
 Each lesson is saved as a Markdown file with the ".md" extension. Markdown is a simple formatting language that allows me to organize information using headings, paragraphs, lists, links and code examples.
 
-Question 3: **What is the purpose of the Code section?**
+**Question 3:** ***What is the purpose of the Code section?***
 
 Answer:
 
@@ -311,7 +311,7 @@ The Code section is the main working area of my GitHub repository. It stores and
 
 For example, I use the Code section to access the "00-github-skills/" folder, where my GitHub lessons are stored.
 
-Question 4: **What is the difference between an Issue and a Pull Request?**
+**Question 4:** ***What is the difference between an Issue and a Pull Request?***
 
 Answer:
 
@@ -321,7 +321,7 @@ A Pull Request is used to propose changes to files in a repository so that the c
 
 In simple terms, an Issue identifies something that needs attention, while a Pull Request proposes actual changes to a project.
 
-Question 5: **What is the purpose of GitHub Actions?**
+**Question 5:** ***What is the purpose of GitHub Actions?***
 
 Answer:
 
@@ -331,7 +331,7 @@ Automation means allowing a computer to perform certain tasks automatically inst
 
 For example, GitHub Actions can automatically test software, check for errors, build applications and publish websites. It helps developers save time and improve their development workflow.
 
-Question 6: **Why is commit history important?**
+**Question 6:** ***Why is commit history important?***
 
 Answer:
 
@@ -345,9 +345,9 @@ It also helps me follow my learning progress and maintain an organized record of
 
 ---
 
-7. *Knowledge Assessment: Questions and My Answers
+**7. Knowledge Assessment: Questions and My Answers**
 
-Question 1: **What is the GitHub repository interface?**
+**Question 1:** ***What is the GitHub repository interface?***
 
 Answer:
 
@@ -355,7 +355,7 @@ The GitHub repository interface is the collection of pages, tabs, menus, buttons
 
 It provides the working environment where I can view files, create folders, edit documents, track changes and manage my project.
 
-Question 2: **What is the purpose of the Code section?**
+**Question 2:** ***What is the purpose of the Code section?***
 
 Answer:
 
@@ -363,7 +363,7 @@ The Code section stores and displays the main contents of my repository, includi
 
 I use it to create, view, edit and organize my learning documents and project materials.
 
-Question 3: **What are GitHub Issues used for?**
+**Question 3:** ***What are GitHub Issues used for?***
 
 Answer:
 
@@ -371,7 +371,7 @@ GitHub Issues are used to report problems, suggest improvements, ask questions a
 
 They help developers and project owners identify and track work that requires attention.
 
-Question 4: **What is a Pull Request?**
+**Question 4:** ***What is a Pull Request?***
 
 Answer:
 
@@ -381,7 +381,7 @@ It allows other people to review, discuss and approve proposed changes before th
 
 It is especially useful when several developers collaborate on the same project.
 
-Question 5: **What does GitHub Actions do?**
+**Question 5:** ***What does GitHub Actions do?***
 
 Answer:
 
@@ -391,7 +391,7 @@ It can automatically test software, check code for errors, build applications an
 
 It helps developers reduce repetitive manual work and improve efficiency.
 
-Question 6: **Explain the difference between a branch and a repository.**
+**Question 6:** ***Explain the difference between a branch and a repository.***
 
 Answer:
 
@@ -403,7 +403,7 @@ For example, The-Computing-Forge is my repository, while "main" is its default b
 
 In simple terms, a repository contains the project, while a branch provides a separate path for developing changes within that project.
 
-Question 7: **What is the purpose of commit history?**
+**Question 7:** ***What is the purpose of commit history?***
 
 Answer:
 
@@ -415,7 +415,7 @@ It is useful for tracking progress, reviewing previous work and maintaining a cl
 
 ---
 
-8. *Lesson Summary*
+**8. Lesson Summary**
 
 In this lesson, we learned that the GitHub repository interface contains different sections and tools that help users manage projects.
 
@@ -435,9 +435,9 @@ We also learned about repository names, branches, files, folders, commits, Watch
 
 Understanding these elements is important because they form the foundation of working professionally with GitHub.
 
-9. *Lesson Reflection: My Reflection*
+**9. Lesson Reflection: My Reflection**
 
-1. **Can I navigate my GitHub repository confidently?**
+**1.** ***Can I navigate my GitHub repository confidently?***
 
 Answer:
 
@@ -445,19 +445,19 @@ Yes. I am learning how to navigate my repository, access its Code section, open 
 
 I am still improving my practical skills through regular exercises.
 
-2. **Can I explain the purpose of the main repository sections?**
+**2.** ***Can I explain the purpose of the main repository sections?***
 
 Answer:
 
 Yes. I now understand that different GitHub sections serve different purposes. For example, Code manages project files, Issues track problems and tasks, Pull Requests propose changes, Actions automate tasks, Projects organize work, and Settings manages repository configuration.
 
-3. **Can I identify where my learning documents are stored?**
+**3.** ***Can I identify where my learning documents are stored?***
 
 Answer:
 
 Yes. My learning documents are stored in the Code section of The-Computing-Forge. They are organized into numbered subject folders, with each lesson saved as a Markdown file.
 
-4. **Can I explain why GitHub is useful in software development?**
+**4.** ***Can I explain why GitHub is useful in software development?***
 
 Answer:
 
@@ -467,7 +467,7 @@ It also provides a platform for documenting my learning journey, practising tech
 
 ---
 
-*My Lesson 2 Conclusion*
+**My Lesson 2 Conclusion**
 
 Through this lesson, I have developed a better understanding of the GitHub repository interface and its main tools.
 
@@ -483,9 +483,9 @@ I am building my knowledge one lesson, one concept and one practical exercise at
 ---
 You have completed Lesson 2.
 
-**Continue Your Learning Journey
+***Continue Your Learning Journey
 
-Ready for the next step?**
+Ready for the next step?***
 
 Click the link to continue to Lesson 3: Creating, Editing and Deleting Files and Folders in GitHub.
 
