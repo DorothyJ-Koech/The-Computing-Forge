@@ -487,7 +487,7 @@ You have completed Lesson 2.
 
 Ready for the next step?***
 
-Click the link to continue to Lesson 3: Creating, Editing and Deleting Files and Folders in GitHub.
+Click the link below to continue to Lesson 3:
 
 ➡️  ["Go to Lesson 3: Creating, Editing and Deleting Files and Folders in GitHub"](lesson-03-creating-editing-and-deleting-files-and-folders.md)
 
