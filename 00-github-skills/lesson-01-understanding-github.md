@@ -1,6 +1,11 @@
-you# <ins>GitHub Skills  — Lesson 1: Understanding Git, GitHub and Repositories</ins>
 
-1. **Learning Objectives**
+[⬅️ Back to Main README](../README.md)
+
+---
+
+<ins>**GitHub Skills  — Lesson 1: Understanding Git, GitHub and Repositories**</ins>
+
+**1. Learning Objectives**
 
 By the end of this lesson, I should be able to:
 
@@ -12,7 +17,7 @@ By the end of this lesson, I should be able to:
 - Explain commits and version control.
 - Understand the purpose of Markdown.
 
-2. **What Is GitHub?**
+**2. What Is GitHub?**
 
 GitHub is an online platform for hosting, managing, sharing and collaborating on software projects and other digital work.
 
@@ -20,11 +25,11 @@ It allows developers and learners to store programming code, documentation, lear
 
 GitHub can also be used to demonstrate technical skills through a public portfolio.
 
-3. **What Is Git?**
+**3. What Is Git?**
 
 Git is a distributed version control system.
 
-Version control means recording changes made to files over time.
+*Version control means recording changes made to files over time.*
 
 Git helps developers:
 
@@ -34,13 +39,13 @@ Git helps developers:
 - Work on separate development branches.
 - Collaborate on projects.
 
-Distributed means that developers can maintain complete local copies of a repository, including its history.
+*Distributed means that developers can maintain complete local copies of a repository, including its history.*
 
-4. **Git Versus GitHub**
+**4. Git Versus GitHub**
 
 Although Git and GitHub are related, they are two different technologies.
 
-4.1 **Git**
+**4.1** ***Git***
 
 Git is a distributed version control system used to track changes made to files over time.
 
@@ -53,7 +58,7 @@ Git is a distributed version control system used to track changes made to files 
 - ***Collaboration support:*** Helps developers combine and manage changes from different contributors.
 - ***Recovery:*** Makes it possible to review and restore earlier versions of files.
 
-4.2 **GitHub**
+**4.2** ***GitHub***
 
 GitHub is an online platform that hosts Git repositories and provides tools for managing and collaborating on projects.
 
@@ -67,14 +72,14 @@ GitHub is an online platform that hosts Git repositories and provides tools for 
 - ***Project documentation:*** Supports README files and Markdown documentation.
 - ***Version history access:*** Displays commits and changes made to a repository.
 
-4.3 **Relationship Between Git and GitHub**
+**4.3** ***Relationship Between Git and GitHub***
 
 Git manages version control, while GitHub provides an online environment for hosting Git repositories and collaborating with other people.
 
 Git can work independently without GitHub. However, GitHub uses Git to manage the version history of hosted repositories.
 
 
-5. **What Is a Repository?**
+**5. What Is a Repository?**
 
 A repository, commonly called a ***repo***, is a project space containing files, folders and version history.
 
@@ -86,7 +91,7 @@ Example:
 
 This repository will organise my Computer Science studies and practical GitHub learning.
 
-6. **Important GitHub Terminology**
+**6. Important GitHub Terminology**
 
 - ***Repository:*** A project space containing files and version history.
 - ***File:*** A document, program or other stored item.
@@ -100,7 +105,7 @@ This repository will organise my Computer Science studies and practical GitHub l
 - ***Pull:*** Bringing remote changes into a local repository.
 - ***Clone:*** Creating a local copy of a repository.
 
-7. **Understanding Commits**
+**7. Understanding Commits**
 
 A commit records a snapshot of changes in a Git repository.
 
@@ -114,9 +119,9 @@ Examples:
 
 Commits help maintain an understandable project history.
 
-8. **Markdown and Its Purpose**
+**8. Markdown and Its Purpose**
 
-8.1 **What Is Markdown?**
+**8.1** ***What Is Markdown?***
 
 Markdown is a lightweight markup language used to format plain text into structured and readable documents.
 
@@ -124,7 +129,7 @@ It uses simple symbols and characters to create headings, paragraphs, lists, lin
 
 Markdown is commonly used on GitHub to write README files, project documentation, programming notes and technical tutorials.
 
-8.2 **Characteristics of Markdown**
+**8.2** ***Characteristics of Markdown***
 
 - ***Simple syntax:*** Uses easy-to-understand symbols and characters for formatting text.
 - ***Lightweight:*** Does not require complicated formatting commands.
@@ -135,7 +140,7 @@ Markdown is commonly used on GitHub to write README files, project documentation
 - ***Code support:*** Allows programmers to display code clearly within documentation.
 - ***File extension:*** Markdown documents commonly use the ".md" or ".markdown" file extension.
 
-8.3 **Purpose of Markdown**
+**8.3** ***Purpose of Markdown***
 
 Markdown is used for several purposes:
 
@@ -147,7 +152,7 @@ Markdown is used for several purposes:
 - ***Collaboration:*** Helps teams create and maintain consistent project documentation.
 - ***Knowledge sharing:*** Makes information easier to publish and share online.
 
-8.4 **Basic Markdown Syntax**
+**8.4** ***Basic Markdown Syntax***
 
 Markdown uses special symbols to format text.
 
@@ -179,22 +184,32 @@ When GitHub renders this Markdown, it displays.
 
 As a large heading without showing the "#" symbol before it.
 
-8.5 **Importance of Markdown in GitHub**
+**8.5** ***Importance of Markdown in GitHub***
 
 Markdown is important in GitHub because it makes project documentation easier to organise, read, understand and maintain.
 
 It allows developers and learners to create professional-looking documentation without needing advanced word-processing software.
 
-9. **Practical Understanding**
+**9. Practical Understanding**
 
 My repository, ***The-Computing-Forge***, will contain separate folders for GitHub skills, Computer Science subjects, programming, mathematics and practical projects.
 
 The GitHub skills folder will document my progress in learning version control, repository management, Markdown and collaboration.
 
-10. **Lesson Reflection**
+**10. Lesson Reflection**
 
 I have learned that Git is a version control system, while GitHub is an online platform that hosts Git repositories and supports collaboration.
 
 I have also learned that repositories organise project files and that commits record changes over time.
 
-Next lesson: Understanding the GitHub repository interface and learning how to create and manage files and folders.
+---
+
+*** Continue learning*** 
+
+Click the link below to go to the Next Lesson:
+
+---
+
+**[➡️ Next Lesson: Understanding the GitHub Repository Interface](lesson-02-understanding-the-github-repository-interface.md)**
+
+Next, lesson 2: Understanding how to navigate the GitHub repository sections and learning how to create and manage files and folders.
