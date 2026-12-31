@@ -1,6 +1,7 @@
-**<ins>GitHub Skills — Lesson 2: Understanding the GitHub Repository Interface<ins/>**
 
 ["⬅️ Go back to Lesson 1: Understanding Git, GitHub and Repositories"](lesson-01-understanding-github.md)
+
+**<ins>GitHub Skills — Lesson 2: Understanding the GitHub Repository Interface<ins/>**
 
 ---
 
